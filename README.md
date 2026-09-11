@@ -22,7 +22,7 @@ Defense strategy has long depended not only on material capacity but also on the
 
 | Path | Description |
 | --- | --- |
-| [`index.html`](index.html) | The complete paper as a single web page: title page, abstract, all seven sections, 114 notes, and the bibliography |
+| [`index.html`](index.html) | The complete paper as a single web page: title page, abstract, table of contents, all seven sections, 114 notes, and the bibliography |
 | [`assets/`](assets) | Favicon and touch icon used by the page |
 | [`CITATION.cff`](CITATION.cff) | Machine-readable citation metadata |
 | [`LICENSE`](LICENSE) | Copyright notice and license terms |
@@ -62,9 +62,9 @@ BibTeX:
 
 © 2025 Alyssa I. Agard. All rights reserved.
 
-*Decision-Making in Defense Policy: Institutions, Bias, and Strategic Accountability* © 2025 by Alyssa I. Agard is licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+*Decision-Making in Defense Policy: Institutions, Bias, and Strategic Accountability* © 2025 by Alyssa I. Agard is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-You may share this work in unadapted form, for noncommercial purposes, with credit to the author. You may not distribute modified versions. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means, including photocopying or other electronic or mechanical methods, without prior written permission of the copyright owner, except as permitted by the Creative Commons license. Full terms are in [`LICENSE`](LICENSE).
+You may share and adapt this work for noncommercial purposes, provided the author is credited and any adapted material is distributed under the same license. Full terms are in [`LICENSE`](LICENSE).
 
 ## Disclaimer
 

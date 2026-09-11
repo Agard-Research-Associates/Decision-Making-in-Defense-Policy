@@ -12,162 +12,140 @@
 <meta property="og:title" content="Decision-Making in Defense Policy: Institutions, Bias, and Strategic Accountability">
 <meta property="og:description" content="Working paper, not peer reviewed. Full text.">
 <meta property="og:type" content="article">
+<meta name="dc.rights" content="CC BY-NC-SA 4.0">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#131c26;
-    --ink-soft:#3d4b59;
-    --steel:#697a8a;
-    --paper:#eef0f2;
-    --card:#f8f9fa;
-    --rule:#c9d1d8;
-    --signal:#a8560c;
-    --signal-tint:#fbf1e4;
-    --measure:68ch;
-  }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
   body{
-    margin:0;background:var(--paper);color:var(--ink);
-    font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
-    font-size:17px;line-height:1.6;
+    margin:0;
+    background:#ffffff;
+    color:#000000;
+    font-family:"Times New Roman",Times,serif;
+    font-size:12pt;
+    line-height:2;
   }
-  .wrap{max-width:840px;margin:0 auto;padding:0 28px}
-  a{color:var(--signal)}
-  a:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+  .page{max-width:8.5in;margin:0 auto;padding:1in;background:#ffffff}
+
+  a{color:#0563c1}
+  a:focus-visible{outline:2px solid #0563c1;outline-offset:2px}
   .skip{position:absolute;left:-9999px}
-  .skip:focus{left:20px;top:12px;z-index:20;background:#fff;padding:10px 14px;border:1px solid var(--ink)}
+  .skip:focus{left:12px;top:12px;z-index:5;background:#fff;border:1px solid #000;padding:8px 12px}
 
-  /* Running head: the record's status travels with the reader. */
-  .topbar{
-    position:sticky;top:0;z-index:10;background:rgba(238,240,242,.94);
-    backdrop-filter:saturate(140%) blur(6px);border-bottom:1px solid var(--rule);
+  /* ---------- title page ---------- */
+  .cover{text-align:center;padding:1.6in 0 0}
+  .cover h1{font-size:14pt;font-weight:400;line-height:1.7;margin:0;letter-spacing:0}
+  .cover h1 .sub{display:block;font-size:14pt;font-weight:400;margin-top:.15em}
+  .cover .by{margin:.9in 0 0;line-height:1.9}
+  .cover .author{margin:0;line-height:1.9}
+  .cover .date{margin:.55in 0 0;line-height:1.9}
+  .cover .kind{margin:.1in 0 0;line-height:1.9}
+  .cover .rights{margin:1.5in auto 0;max-width:6in;font-size:9pt;line-height:1.5}
+  .cover .rights p{margin:0 0 .5em}
+  .cover .noticehead{margin:.35in 0 .35em;font-size:10pt;font-weight:700;line-height:1.4}
+  .cover .noticebody{margin:0 auto;max-width:6in;font-size:9.5pt;line-height:1.5;text-align:left}
+  .cover .noticebody p{margin:0 0 .5em}
+
+  hr.pagebreak{border:0;border-top:1px solid #000;margin:1in 0 .8in;opacity:.25}
+
+  /* ---------- headings ---------- */
+  h2.label{
+    font-size:12pt;font-weight:700;text-align:center;
+    margin:2.2em 0 1em;line-height:1.6;
   }
-  .topbar .wrap{
-    display:flex;gap:16px;align-items:center;justify-content:space-between;
-    padding-top:9px;padding-bottom:9px;
-    font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-    font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--steel);
-  }
-  .topbar .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .topbar .chip{color:var(--signal);border:1px solid #e0c9ab;background:var(--signal-tint);padding:3px 8px;white-space:nowrap}
-  .topbar a{color:var(--steel);text-decoration:none;white-space:nowrap}
-  .topbar a:hover{color:var(--ink)}
+  h2.head{font-size:12pt;font-weight:700;margin:2.2em 0 .9em;line-height:1.6;text-align:left}
+  h3.subhead{font-size:12pt;font-weight:700;font-style:italic;margin:1.6em 0 .6em;line-height:1.6}
 
-  header.titlepage{padding:76px 0 0}
-  .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--steel);margin:0 0 26px}
-  h1{font-family:"Newsreader",Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2.1rem,5.1vw,3.35rem);line-height:1.14;letter-spacing:-.015em;margin:0;text-wrap:balance}
-  h1 .sub{display:block;font-size:.6em;line-height:1.28;color:var(--ink-soft);margin-top:.42em}
-  .byline{margin:34px 0 0;font-family:"Newsreader",Georgia,serif;font-size:1.3rem;font-weight:500}
-  .imprint{margin:6px 0 0;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--steel)}
-  hr.rule{height:1px;background:var(--rule);border:0;margin:56px 0 0}
+  /* ---------- body text ---------- */
+  .body p{margin:0;text-indent:.5in;text-align:left;orphans:2;widows:2}
+  .abstract p{margin:0;text-indent:0;text-align:left}
+  p.plain{margin:0 0 1em;text-indent:0}
+  p.kw{margin:0;text-indent:0}
 
-  .notice{margin:44px 0 0;padding:22px 24px;background:var(--signal-tint);border:1px solid #e6d3ba;border-left:4px solid var(--signal)}
-  .notice h2{margin:0 0 8px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--signal)}
-  .notice p{margin:0;max-width:var(--measure);font-size:15.5px;color:#4a3a26}
-  .notice p + p{margin-top:10px}
-
-  section{padding:54px 0 0;scroll-margin-top:64px}
-  h2.label{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--steel);margin:0 0 20px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
-  h3.subhead{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.16rem;margin:2em 0 .7em;max-width:var(--measure);color:#22303d}
-  h2.head{font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.24;margin:0 0 6px;max-width:var(--measure);letter-spacing:-.01em}
-  .secnum{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--signal);display:block;margin:0 0 12px}
-  .sechead{border-top:1px solid var(--rule);padding-top:26px;margin-bottom:26px}
-
-  p{max-width:var(--measure)}
-  .body p{font-family:"Newsreader",Georgia,serif;font-size:1.19rem;line-height:1.74;color:#1c2733;margin:0 0 1.15em;hyphens:auto}
-  .abstract p{font-family:"Newsreader",Georgia,serif;font-size:1.19rem;line-height:1.74;color:#1c2733;margin:0}
-  .lead{font-size:1.24rem}
-
-  sup.fn{font-family:"IBM Plex Sans",sans-serif;font-size:.62em;line-height:0;vertical-align:super}
-  sup.fn a{text-decoration:none;padding:0 1px}
+  sup.fn{font-size:.7em;line-height:0;vertical-align:super}
+  sup.fn a{color:#000;text-decoration:none}
   sup.fn a:hover{text-decoration:underline}
-  :target{background:#fdf3e2}
+  :target{background:#f2f2f2}
 
-  ul.keys{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;max-width:var(--measure)}
-  ul.keys li{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;color:var(--ink-soft);background:var(--card);border:1px solid var(--rule);padding:5px 10px}
+  /* ---------- table of contents ---------- */
+  nav.toc{margin:0 auto;max-width:6.2in}
+  nav.toc ol{list-style:none;counter-reset:toc;margin:0;padding:0}
+  nav.toc ol li{counter-increment:toc;margin:0 0 .35em;line-height:1.6}
+  nav.toc ol a{color:#000;text-decoration:none;display:block;padding:.1em 0}
+  nav.toc ol a:hover,nav.toc ol a:focus{text-decoration:underline}
+  nav.toc ol a::before{content:counter(toc,upper-roman) ".  "}
+  nav.toc p.aux{margin:1em 0 0;text-indent:0;text-align:center}
+  nav.toc p.aux a{color:#000}
 
-  nav.toc ol{list-style:none;counter-reset:toc;margin:0;padding:0;max-width:var(--measure)}
-  nav.toc li{counter-increment:toc;border-bottom:1px solid var(--rule)}
-  nav.toc li:first-child{border-top:1px solid var(--rule)}
-  nav.toc ol a{display:flex;gap:16px;align-items:baseline;padding:13px 2px;text-decoration:none;color:var(--ink)}
-  nav.toc ol a:hover{color:var(--signal)}
-  nav.toc ol a::before{content:counter(toc,upper-roman);font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;color:var(--steel);min-width:2.6em;letter-spacing:.1em}
-  nav.toc ol span{font-family:"Newsreader",Georgia,serif;font-size:1.05rem}
-
-  figure{margin:36px 0;max-width:100%}
-  figure img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--rule)}
-  figure svg{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--rule)}
-  figcaption{margin-top:12px;font-size:14px;line-height:1.55;color:var(--ink-soft);max-width:var(--measure)}
-  figcaption b{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--signal);font-weight:500;display:block;margin-bottom:5px}
-
-  ol.notes{font-size:14px;line-height:1.6;color:var(--ink-soft);padding-left:2.4em;max-width:78ch}
-  ol.notes li{margin:0 0 .7em;scroll-margin-top:70px;overflow-wrap:anywhere}
-  ol.notes li::marker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;color:var(--steel)}
-  a.back{text-decoration:none;color:var(--steel);font-size:12px;margin-left:4px}
-  a.back:hover{color:var(--signal)}
-
-  .biblio{max-width:78ch}
-  .biblio p{font-size:14.5px;line-height:1.55;color:var(--ink-soft);padding-left:2.2em;text-indent:-2.2em;margin:0 0 .8em;max-width:none;word-break:break-word}
-
-  p.body-note{max-width:var(--measure);font-size:16px;color:var(--ink-soft);margin:0 0 14px}
-  footer{margin-top:70px;border-top:1px solid var(--rule);padding:26px 0 80px}
-  footer p{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.1em;color:var(--steel);margin:0 0 6px;max-width:82ch;line-height:1.8}
-
-  @media (max-width:600px){
-    body{font-size:16px}
-    header.titlepage{padding-top:44px}
-    .wrap{padding:0 20px}
-    .body p,.abstract p{font-size:1.08rem}
-    .topbar .t{display:none}
+  /* ---------- notes and references ---------- */
+  ol.notes{font-size:10pt;line-height:1.45;margin:0;padding-left:2.4em}
+  ol.notes li{margin:0 0 .6em;scroll-margin-top:12px;overflow-wrap:anywhere}
+  ol.refs{font-size:11pt;line-height:1.5;margin:0;padding-left:2.4em}
+  ol.refs li{margin:0 0 .7em;scroll-margin-top:12px;overflow-wrap:anywhere}
+  a.back{text-decoration:none;color:#000;font-size:10pt}
+  .biblio{margin:0}
+  .biblio p{
+    font-size:11pt;line-height:1.5;margin:0 0 .7em;
+    padding-left:.5in;text-indent:-.5in;text-align:left;overflow-wrap:anywhere;
   }
+
+  section{scroll-margin-top:12px}
+  footer{margin-top:2.4em;padding-top:1em;border-top:1px solid #000}
+  footer p{margin:0 0 .3em;font-size:9.5pt;line-height:1.5;text-indent:0}
+
+  @media (max-width:820px){
+    body{font-size:11.5pt;line-height:1.85}
+    .page{padding:.55in .4in}
+    .cover{padding-top:.7in}
+    .cover .rights{margin-top:.8in}
+    .body p{text-indent:.3in}
+    .biblio p{padding-left:.3in;text-indent:-.3in}
+  }
+
   @media print{
-    .topbar,nav.toc{display:none}
-    body{background:#fff;font-size:11pt}
-    .body p,.abstract p{font-size:11.5pt}
+    .page{max-width:none;padding:0}
+    @page{margin:1in}
     a{color:#000;text-decoration:none}
-    section{padding-top:24px}
+    hr.pagebreak{border:0;break-after:page;margin:0}
+    h2.head,h2.label{break-after:avoid}
+    .body p{orphans:3;widows:3}
   }
 </style>
 </head>
 <body>
 <a class="skip" href="#abstract">Skip to the abstract</a>
 
-<div class="topbar">
-  <div class="wrap">
-    <span class="chip">Working paper · Not peer reviewed</span>
-    <span class="t">Agard · Decision-Making in Defense Policy · October 2025</span>
-    <a href="#contents">Contents</a>
-  </div>
-</div>
-
-<div class="wrap">
+<div class="page">
 <article>
 
-  <header class="titlepage">
-    <p class="eyebrow">Working paper · Independent research</p>
-    <h1>
-      Decision-Making in Defense Policy
-      <span class="sub">Institutions, Bias, and Strategic Accountability</span>
-    </h1>
-    <p class="byline">Alyssa I. Agard</p>
-    <p class="imprint">23 October 2025 · Working paper · Version 1</p>
-    <p class="imprint"><a href="https://orcid.org/0009-0008-5783-2437">ORCID 0009-0008-5783-2437</a></p>
-    <hr class="rule">
+  <header class="cover">
+    <h1>Decision-Making in Defense Policy
+      <span class="sub">Institutions, Bias, and Strategic Accountability</span></h1>
+    <p class="by">By</p>
+    <p class="author">Alyssa I. Agard</p>
+    <p class="date">October 23, 2025</p>
+    <p class="kind">Working Paper</p>
+
+    <div class="rights">
+      <p>&copy; 2025 Alyssa I. Agard. All rights reserved.</p>
+      <p>Decision-Making in Defense Policy: Institutions, Bias, and Strategic Accountability &copy; 2025 by Alyssa I. Agard is licensed under
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. To view a copy of this license, visit
+      https://creativecommons.org/licenses/by-nc-sa/4.0/</p>
+      <p class="noticehead">Working Paper Notice</p>
+      <div class="noticebody">
+      <p>This is an independent working paper. It has not been peer reviewed, it has not been submitted to a journal, and it has not been published elsewhere. It represents the author's own analysis.</p>
+      <p>Arguments and conclusions are working positions and may be revised. Cite it as a working paper, not as peer-reviewed research.</p>
+      </div>
+    </div>
   </header>
 
-  <aside class="notice" role="note">
-    <h2>&#9888; Working paper · Not peer reviewed</h2>
-    <p>This is an independent working paper. It has not been peer reviewed, it has not been submitted to a journal, and it has not been published elsewhere. It represents the author's own analysis.</p>
-    <p>Arguments and conclusions are working positions and may be revised. Cite it as a working paper, not as peer-reviewed research.</p>
-  </aside>
+  <hr class="pagebreak">
 
   <section id="abstract">
     <h2 class="label">Abstract</h2>
@@ -176,19 +154,11 @@
 
   <section id="keywords">
     <h2 class="label">Keywords</h2>
-    <ul class="keys">
-      <li>defense decision making</li>
-      <li>strategic judgment</li>
-      <li>civil military relations</li>
-      <li>Cuban Missile Crisis</li>
-      <li>Vietnam War</li>
-      <li>War on Terror</li>
-      <li>historical policy analysis</li>
-    </ul>
+    <p class="kw">defense decision making; strategic judgment; civil military relations; Cuban Missile Crisis; Vietnam War; War on Terror; historical policy analysis</p>
   </section>
 
   <section id="contents">
-    <h2 class="label">Contents</h2>
+    <h2 class="label">Table of Contents</h2>
     <nav class="toc">
       <ol>
         <li><a href="#introduction"><span>Introduction</span></a></li>
@@ -199,16 +169,13 @@
         <li><a href="#case-studies-in-defense-decision"><span>Case Studies in Defense Decision-Making</span></a></li>
         <li><a href="#conclusion"><span>Conclusion</span></a></li>
       </ol>
-      <p class="body-note" style="margin-top:18px"><a href="#notes">Notes</a> &nbsp;·&nbsp; <a href="#bibliography">Bibliography</a> &nbsp;·&nbsp; <a href="#license">Copyright and license</a></p>
+      <p class="aux"><a href="#notes">Notes</a> &nbsp;·&nbsp; <a href="#bibliography">Bibliography</a> &nbsp;·&nbsp; <a href="#license">Copyright and License</a></p>
     </nav>
   </section>
 
 
   <section id="introduction">
-    <div class="sechead">
-      <span class="secnum">Section I</span>
-      <h2 class="head">Introduction</h2>
-    </div>
+    <h2 class="head">I. Introduction</h2>
     <div class="body">
       <p>Throughout modern history, defense decision-making has served as a decisive determinant of national survival and legitimacy. The miscalculations that led to World War I illustrate how flawed assumptions and limited communication can transform political tensions into global conflicts. Likewise, during the 1962 Cuban Missile Crisis, the world teetered on the edge of nuclear war as policymakers balanced intelligence, uncertainty, and moral restraint. After September 11, 2001, the United States faced a new form of strategic ambiguity as it responded to terrorism with sweeping military and legal measures that reshaped global norms. Each of these events demonstrates that defense decisions carry consequences not only for national security but also for ethical credibility and institutional legitimacy. The ability to manage uncertainty, bias, and institutional complexity has repeatedly determined whether societies have avoided catastrophe or deepened it.<sup class="fn" id="r1"><a href="#n1">1</a></sup> In this light, studying how leaders decide under pressure is as vital as studying the outcomes of their decisions.</p>
       <p>Defense policy is often reduced to questions of technology or military capability; however, history shows that judgment under uncertainty defines its success. Decision-makers rely on mental shortcuts that help them simplify complexity but also produce systematic biases. Cognitive psychology identifies these as heuristics that can distort reasoning through overconfidence, anchoring, and availability effects.<sup class="fn" id="r2"><a href="#n2">2</a></sup> In defense environments, these biases can lead to overestimation of capabilities or misjudgment of adversaries, resulting in costly strategic errors.<sup class="fn" id="r3"><a href="#n3">3</a></sup> Military professionals operating under time pressure often modify their cognitive processes to meet operational demands, which can amplify such errors.<sup class="fn" id="r4"><a href="#n4">4</a></sup> Overconfidence bias, in particular, leads experts to assume that experience equates to accuracy, thereby underestimating risk and dissenting analysis.<sup class="fn" id="r5"><a href="#n5">5</a></sup> Therefore, understanding how cognitive biases shape defense judgment provides a critical foundation for reforming strategic institutions and improving decision quality.</p>
@@ -218,10 +185,7 @@
   </section>
 
   <section id="conceptual-foundations-in-defense-policy">
-    <div class="sechead">
-      <span class="secnum">Section II</span>
-      <h2 class="head">Conceptual Foundations in Defense Policy</h2>
-    </div>
+    <h2 class="head">II. Conceptual Foundations in Defense Policy</h2>
     <div class="body">
       <p>Defense policy rests on theoretical foundations that define how uncertainty, authority, and morality interact within strategic decision-making. Understanding these foundations requires examining the cognitive and institutional limits that constrain rational judgment in conditions of conflict. The works of Clausewitz, Huntington, and subsequent scholars illustrate that friction, civil–military relations, and ethical reasoning form the structural and moral core of defense thought. This section analyzes these conceptual elements to explain how enduring uncertainties shape both the practice and philosophy of defense decision-making.</p>
       <h3 class="subhead">Friction and Uncertainty</h3>
@@ -238,10 +202,7 @@
   </section>
 
   <section id="core-drivers-of-defense-policy">
-    <div class="sechead">
-      <span class="secnum">Section III</span>
-      <h2 class="head">Core Drivers of Defense Policy Decisions</h2>
-    </div>
+    <h2 class="head">III. Core Drivers of Defense Policy Decisions</h2>
     <div class="body">
       <p>Historically, defense decision-making has depended on the interaction of political, military, and institutional forces that determine how information, strategy, and values are translated into policy. Across different periods, recurring drivers such as leadership behavior, intelligence performance, and deliberative structures have shaped national outcomes during war and crisis. The interplay of these factors reveals that the quality of defense policy is not solely a function of resources but also of how decision-makers integrate judgment, evidence, and authority. This section examines these historical drivers through four primary dimensions: actors and stakeholders, information and intelligence, processes of deliberation, and values and norms.</p>
       <h3 class="subhead">Actors and Stakeholders</h3>
@@ -265,10 +226,7 @@
   </section>
 
   <section id="challenges-in-defense-decision-making">
-    <div class="sechead">
-      <span class="secnum">Section IV</span>
-      <h2 class="head">Challenges in Defense Decision-Making</h2>
-    </div>
+    <h2 class="head">IV. Challenges in Defense Decision-Making</h2>
     <div class="body">
       <p>In the past, defense decision-making was shaped by human and institutional limitations as a result of external threats. Crises often expose flaws in judgment, secrecy, and accountability that undermine national strategy, even when intentions are sound. This section examines the major challenges that have historically constrained effective defense policy, focusing on the recurring problems of cognition, exclusion, secrecy, and short-termism. These pitfalls reveal that the quality of defense choices depends not only on the availability of information but also on how leaders interpret, debate, and act on it under pressure. From the groupthink of Vietnam to the secrecy of Cold War nuclear planning, defense failures frequently stem from systemic tendencies rather than isolated mistakes. Understanding these enduring weaknesses provides insight into why even advanced institutions struggle to balance strategic foresight with ethical and democratic responsibility.</p>
       <h3 class="subhead">Cognitive Bias in Crises</h3>
@@ -290,10 +248,7 @@
   </section>
 
   <section id="pathways-to-stronger-defense-decision">
-    <div class="sechead">
-      <span class="secnum">Section V</span>
-      <h2 class="head">Pathways to Stronger Defense Decision-Making</h2>
-    </div>
+    <h2 class="head">V. Pathways to Stronger Defense Decision-Making</h2>
     <div class="body">
       <p>The history of defense strategy reveals that decision-making effectiveness depends on the ability of institutions to adapt, integrate lessons, and remain accountable to ethical and political principles. Wars and crises have repeatedly shown that even powerful nations can falter when they fail to institutionalize learning, coordination, and moral reflection. This section examines how structured reforms and behavioral mechanisms have historically strengthened defense decision-making. Through the integration of red-teaming and wargaming, institutional redesign, inclusivity in strategic planning, ethical oversight, and adaptive learning, defense systems have evolved to meet complex and changing threats. The following analysis explores these pathways through historical examples and scholarly research, demonstrating that reforming how states decide on matters of war and security is as crucial as technological or military advancement.<sup class="fn" id="r61"><a href="#n61">61</a></sup></p>
       <h3 class="subhead">Behavioral Tools</h3>
@@ -321,10 +276,7 @@
   </section>
 
   <section id="case-studies-in-defense-decision">
-    <div class="sechead">
-      <span class="secnum">Section VI</span>
-      <h2 class="head">Case Studies in Defense Decision-Making</h2>
-    </div>
+    <h2 class="head">VI. Case Studies in Defense Decision-Making</h2>
     <div class="body">
       <p>Decision-making in defense reflects the tension between strategic necessity, uncertainty, and human fallibility. From the miscalculations that sparked World War I to the narrow avoidance of nuclear war in 1962, national security decisions have consistently revealed how leaders balance limited information with immense consequences. Each era exposes a distinct pattern of institutional processes and psychological influences, showing that the quality of judgment is as decisive as material capability. By analyzing key historical cases, this section demonstrates that the frameworks of perception, organization, and ethics previously outlined are not abstract theories but are living determinants of war and peace. The selected case studies, World War I, the Cuban Missile Crisis, the Vietnam War, and the post-9/11 War on Terror, illustrate the interplay between cognition, bureaucracy, and political leadership that define defense policy outcomes.</p>
       <h3 class="subhead">World War I Decision-Making (1914)</h3>
@@ -347,10 +299,7 @@
   </section>
 
   <section id="conclusion">
-    <div class="sechead">
-      <span class="secnum">Section VII</span>
-      <h2 class="head">Conclusion</h2>
-    </div>
+    <h2 class="head">VII. Conclusion</h2>
     <div class="body">
       <p>Throughout history, the success or failure of a defense strategy has depended less on material power than on the quality and integrity of the decisions that guide it. The central argument of this analysis is that defense policy is not defined solely by weapons or resources, but by how choices are made under uncertainty, which is influenced by cognitive, institutional, and ethical factors. Historical crises such as World War I, the Cuban Missile Crisis, the Vietnam War, and the War on Terror demonstrate that flawed decision-making can be as dangerous as any external threat. When leaders act without structured deliberation, dissent, or moral reflection, they magnify risks and erode legitimacy. Conversely, when institutions incorporate behavioral learning, ethical reasoning, and inclusive consultation, they enhance security and credibility. The moral dimension of defense policy is inseparable from its strategic dimension, as legitimacy sustains power as much as deterrence or capability. This synthesis confirms that defense decision-making is an enduring test of judgment, not merely of force or technology alone.</p>
       <p>The case studies reveal that decision-making failures often stem from recurring weaknesses in perception, organization, and values. The leaders of 1914 succumbed to rigid alliances and overconfidence, while those in 1962 averted nuclear war by institutionalizing dissent and moral restraint. In Vietnam, secrecy and conformity eroded rational assessment, and post-9/11 institutions repeated similar mistakes under the new conditions of fear and urgency. These examples show that cognitive bias, institutional secrecy, and political short-termism persist across generations and adapt to each new context. They also confirmed that deliberate reflection and inclusive processes can correct such tendencies. Therefore, defense decisions represent the intersection of psychology, structure, and ethics, where human reasoning determines the fate of nations. History repeatedly demonstrates that legitimacy, not dominance, defines lasting strength in security policy.</p>
@@ -534,17 +483,21 @@
   </section>
 
   <section id="license">
-    <h2 class="label">Copyright and license</h2>
-    <p class="body-note">&copy; 2025 Alyssa I. Agard. All rights reserved.</p>
-    <p class="body-note"><em>Decision-Making in Defense Policy: Institutions, Bias, and Strategic Accountability</em> &copy; 2025 by Alyssa I. Agard is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>. You may share the work unadapted, for noncommercial purposes, with credit to the author.</p>
-    <p class="body-note">No part of this publication may be reproduced, distributed, or transmitted in any form or by any means, including photocopying or other electronic or mechanical methods, without prior written permission of the copyright owner, except as permitted by the Creative Commons license.</p>
-    <p class="body-note"><strong>How to cite:</strong> Agard, Alyssa I. 2025. &ldquo;Decision-Making in Defense Policy: Institutions, Bias, and Strategic Accountability.&rdquo; Working paper, not peer reviewed. October 23, 2025.</p>
+    <h2 class="label">Copyright and License</h2>
+    <p class="plain">&copy; 2025 Alyssa I. Agard. All rights reserved.</p>
+    <p class="plain">Decision-Making in Defense Policy: Institutions, Bias, and Strategic Accountability &copy; 2025 by Alyssa I. Agard is licensed under
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. This license permits sharing and adaptation for
+    noncommercial purposes, provided the author is credited and any adapted material is
+    distributed under the same license.</p>
+    <p class="plain">To view a copy of this license, visit
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">https://creativecommons.org/licenses/by-nc-sa/4.0/</a>.</p>
+    <p class="plain"><strong>Recommended citation:</strong> Agard, Alyssa I. 2025. "Decision-Making in Defense Policy: Institutions, Bias, and Strategic Accountability." Working paper, not peer reviewed. October 23, 2025.</p>
   </section>
 
   <footer>
-    <p>Working paper &middot; Not peer reviewed &middot; Independent research</p>
-    <p>The views expressed in this paper are those of the author alone.</p>
-    <p>&copy; 2025 Alyssa I. Agard &middot; CC BY-NC-ND 4.0</p>
+    <p>Working Paper &middot; Not peer reviewed &middot; Independent research</p>
+    <p>The views expressed are those of the author alone.</p>
+    <p>&copy; 2025 Alyssa I. Agard &middot; CC BY-NC-SA 4.0</p>
   </footer>
 
 </article>
